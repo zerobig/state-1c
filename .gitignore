@@ -1,0 +1,43 @@
+# Бинарные файлы и выгрузки 1С
+*.cf
+*.cfe
+*.epf
+*.erf
+*.dt
+*.1cd
+*.cfl
+*.lgf
+*.lgp
+
+# Служебные файлы выгрузки в XML (Конфигуратор)
+ConfigDumpInfo.xml
+versions.xml
+*.tmp
+
+# Временные и служебные каталоги 1С
+1Cv8.cdn
+1Cv8.cfl
+*.log
+*.pfl
+*.v8i
+
+# Настройки и метаданные 1C:Enterprise Development Tools (EDT) и Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+*.launch
+build/
+bin/
+
+# Настройки Vanessa Automation / дымовых тестов / сборки (OneScript, gitsync)
+out/
+reports/
+*.ospx
+gitsync.log
+
+# Операционные системы и IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
